@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-26.04
     env:
       # renovate: datasource=github-releases depName=renovatebot/renovate
-      RENOVATE_VERSION: 44.206.0
+      RENOVATE_VERSION: 44.264.1
     steps:
       - name: Get a token from the GitHub App
         id: app-token
